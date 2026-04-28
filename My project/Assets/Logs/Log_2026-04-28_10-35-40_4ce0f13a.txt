@@ -1,0 +1,22 @@
+================================================================================
+  DRIVING SIMULATOR - LOG FILE
+  Session ID: 4ce0f13a
+  Start Time: 2026-04-28 10:35:40
+  Unity Version: 6000.3.2f1
+  Platform: WindowsEditor
+================================================================================
+
+[10:35:40.167] [SYSTEM      ] [LOG     ] Логгер инициализирован
+[10:35:40.169] [SYSTEM      ] [LOG     ] Локализация инициализирована. Всего ключей: 70
+[10:35:40.169] [SYSTEM      ] [LOG     ] Язык автоопределен: Russian (системный: Russian)
+[10:35:40.697] [SYSTEM      ] [LOG     ] Главное меню загружено
+[10:35:42.786] [GAME        ] [LOG     ] EVENT: SettingsTab | Data: Tab: Graphics
+[10:35:42.788] [GAME        ] [LOG     ] EVENT: SettingsOpened | Data: Settings panel opened
+[10:35:43.720] [GAME        ] [LOG     ] EVENT: SettingsTab | Data: Tab: Sound
+[10:35:44.068] [GAME        ] [LOG     ] EVENT: SettingsTab | Data: Tab: Language
+[10:35:44.357] [GAME        ] [LOG     ] EVENT: SettingsTab | Data: Tab: Graphics
+[10:35:44.819] [GAME        ] [LOG     ] EVENT: SettingsClosed | Data: Settings panel closed
+[10:36:26.660] [SYSTEM      ] [LOG     ] Локализация инициализирована. Всего ключей: 70
+[10:36:26.660] [SYSTEM      ] [LOG     ] Язык автоопределен: Russian (системный: Russian)
+[10:36:39.808] [SYSTEM      ] [LOG     ] Главное меню загружено
+[10:36:47.236] [SYSTEM      ] [LOG     ] Приложение закрывается. Длительность сессии: 00:01:07

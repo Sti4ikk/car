@@ -1,0 +1,15 @@
+================================================================================
+  DRIVING SIMULATOR - LOG FILE
+  Session ID: 8ebc4546
+  Start Time: 2026-04-28 10:34:52
+  Unity Version: 6000.3.2f1
+  Platform: WindowsEditor
+================================================================================
+
+[10:34:52.303] [SYSTEM      ] [LOG     ] Логгер инициализирован
+[10:34:52.304] [SYSTEM      ] [LOG     ] Локализация инициализирована. Всего ключей: 70
+[10:34:52.305] [SYSTEM      ] [LOG     ] Язык автоопределен: Russian (системный: Russian)
+[10:34:52.814] [SYSTEM      ] [LOG     ] Главное меню загружено
+[10:34:54.065] [GAME        ] [LOG     ] EVENT: SceneLoad | Data: Scene: SinglePlayer
+[10:34:54.066] [GAME        ] [LOG     ] EVENT: GameModeSelected | Data: Mode: SinglePlayer
+[10:34:55.694] [SYSTEM      ] [LOG     ] Приложение закрывается. Длительность сессии: 00:00:03
