@@ -1,0 +1,44 @@
+================================================================================
+  DRIVING SIMULATOR - LOG FILE
+  Session ID: 0618d921
+  Start Time: 2026-04-30 12:21:16
+  Unity Version: 6000.3.2f1
+  Platform: WindowsEditor
+================================================================================
+
+[12:21:16.147] [SYSTEM      ] [LOG     ] Логгер инициализирован
+[12:21:16.176] [SYSTEM      ] [LOG     ] Данные машины сохранены: Pos(10,00, 20,00, 30,00)
+[12:21:16.177] [GAME        ] [LOG     ] EVENT: CarDataSaved | Data: Position: (10.00, 20.00, 30.00)
+[12:21:16.179] [SYSTEM      ] [LOG     ] Сохранение удалено
+[12:21:16.182] [SYSTEM      ] [LOG     ] Данные машины сохранены: Pos(50,00, 10,00, 75,00)
+[12:21:16.183] [GAME        ] [LOG     ] EVENT: CarDataSaved | Data: Position: (50.00, 10.00, 75.00)
+[12:21:16.184] [SYSTEM      ] [LOG     ] Данные машины загружены: Pos(50,00, 10,00, 75,00)
+[12:21:16.185] [GAME        ] [LOG     ] EVENT: CarDataLoaded | Data: Position: (50.00, 10.00, 75.00)
+[12:21:16.190] [SYSTEM      ] [LOG     ] Данные машины сохранены: Pos(0,00, 0,00, 0,00)
+[12:21:16.191] [GAME        ] [LOG     ] EVENT: CarDataSaved | Data: Position: (0.00, 0.00, 0.00)
+[12:21:16.193] [SYSTEM      ] [LOG     ] Данные машины загружены: Pos(0,00, 0,00, 0,00)
+[12:21:16.193] [GAME        ] [LOG     ] EVENT: CarDataLoaded | Data: Position: (0.00, 0.00, 0.00)
+[12:21:16.196] [SYSTEM      ] [WARNING ] Файл сохранения не найден, используются параметры по умолчанию
+[12:21:16.199] [SYSTEM      ] [LOG     ] Данные машины сохранены: Pos(10,00, 5,00, 15,00)
+[12:21:16.201] [GAME        ] [LOG     ] EVENT: CarDataSaved | Data: Position: (10.00, 5.00, 15.00)
+[12:21:16.201] [SYSTEM      ] [LOG     ] Данные машины загружены: Pos(10,00, 5,00, 15,00)
+[12:21:16.202] [GAME        ] [LOG     ] EVENT: CarDataLoaded | Data: Position: (10.00, 5.00, 15.00)
+[12:21:16.203] [SYSTEM      ] [LOG     ] Данные машины сохранены: Pos(20,00, 10,00, 25,00)
+[12:21:16.204] [GAME        ] [LOG     ] EVENT: CarDataSaved | Data: Position: (20.00, 10.00, 25.00)
+[12:21:16.205] [SYSTEM      ] [LOG     ] Данные машины загружены: Pos(20,00, 10,00, 25,00)
+[12:21:16.206] [GAME        ] [LOG     ] EVENT: CarDataLoaded | Data: Position: (20.00, 10.00, 25.00)
+[12:21:16.209] [SYSTEM      ] [LOG     ] Данные машины сохранены: Pos(100,00, 5,00, 200,00)
+[12:21:16.210] [GAME        ] [LOG     ] EVENT: CarDataSaved | Data: Position: (100.00, 5.00, 200.00)
+[12:21:16.249] [GAME        ] [LOG     ] EVENT: Collision | Data: Object: TestObject, Velocity: 15,50
+[12:21:16.261] [GAME        ] [LOG     ] EVENT: TestEvent | Data: param1, param2
+[12:21:16.264] [SYSTEM      ] [LOG     ] Тестовое сообщение
+[12:21:16.265] [NETWORK     ] [LOG     ] Connect: Test connection
+[12:21:16.269] [PERFORMANCE ] [LOG     ] FPS: 60,50
+[12:21:16.270] [GAME        ] [LOG     ] EVENT: SceneLoad | Data: Scene: TestScene
+[12:21:16.272] [SYSTEM      ] [WARNING ] Тестовое предупреждение
+[12:21:16.290] [NETWORK     ] [LOG     ] Название комнаты валидировано успешно: 'MyRoom123'
+[12:21:16.295] [NETWORK     ] [LOG     ] Название комнаты валидировано успешно: 'Battle_Master_902'
+[12:21:16.301] [SYSTEM      ] [LOG     ] Санитизация: 'Room@#$123' -> 'Room123'
+[12:21:16.302] [NETWORK     ] [LOG     ] Название комнаты валидировано успешно: 'MyRoom'
+[12:21:16.303] [NETWORK     ] [LOG     ] Никнейм валидирован успешно: 'Player123'
+[12:21:16.552] [SYSTEM      ] [LOG     ] Приложение закрывается. Длительность сессии: 00:00:00

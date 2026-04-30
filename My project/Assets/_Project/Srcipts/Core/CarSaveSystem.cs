@@ -1,24 +1,46 @@
 ﻿using UnityEngine;
 using System.IO;
 
+/// <summary>
+/// Сериализуемые данные о положении и повороте машины игрока.
+/// </summary>
 [System.Serializable]
 public class CarData
 {
-    public float posX, posY, posZ;
-    public float rotX, rotY, rotZ;
+    /// <summary>Координата X позиции машины.</summary>
+    public float posX;
+    /// <summary>Координата Y позиции машины.</summary>
+    public float posY;
+    /// <summary>Координата Z позиции машины.</summary>
+    public float posZ;
+    /// <summary>Угол Эйлера X поворота машины (тангаж).</summary>
+    public float rotX;
+    /// <summary>Угол Эйлера Y поворота машины (рыскание).</summary>
+    public float rotY;
+    /// <summary>Угол Эйлера Z поворота машины (крен).</summary>
+    public float rotZ;
 }
 
-// Сисетма сохранения данных о последнем местоположении машины игрока в одиночном режиме
+/// <summary>
+/// Система сохранения данных о последнем местоположении машины игрока в одиночном режиме.
+/// Сохраняет позицию и поворот в JSON-файл при выходе и восстанавливает при запуске.
+/// </summary>
 public class CarSaveSystem : MonoBehaviour
 {
+    /// <summary>Трансформ автомобиля игрока, данные которого сохраняются и загружаются.</summary>
     [SerializeField] private Transform carTransform;
 
+    /// <summary>Пользовательский путь к файлу сохранения. Если не задан — используется путь по умолчанию.</summary>
     private string customSavePath = null;
+
+    /// <summary>Итоговый путь к JSON-файлу сохранения.</summary>
     private string savePath;
 
+    /// <summary>
+    /// Формирует путь к файлу сохранения. Если customSavePath не задан — использует Application.dataPath.
+    /// </summary>
     private void Awake()
     {
-        // Если путь задан извне - используем его, иначе дефолтный
         if (string.IsNullOrEmpty(customSavePath))
         {
             savePath = Path.Combine(Application.dataPath, "_Project\\Car\\CarSaveSystem\\carSave.json");
@@ -27,21 +49,24 @@ public class CarSaveSystem : MonoBehaviour
         {
             savePath = customSavePath;
         }
-
         Debug.Log($"Путь сохранения: {savePath}");
     }
 
-
+    /// <summary>Загружает сохранённые данные машины при старте.</summary>
     private void Start()
     {
         LoadCarData();
     }
 
+    /// <summary>Сохраняет данные машины при выходе из приложения.</summary>
     private void OnApplicationQuit()
     {
         SaveCarData();
     }
 
+    /// <summary>
+    /// Сохраняет текущую позицию и поворот машины в JSON-файл.
+    /// </summary>
     public void SaveCarData()
     {
         try
@@ -55,24 +80,24 @@ public class CarSaveSystem : MonoBehaviour
                 rotY = carTransform.rotation.eulerAngles.y,
                 rotZ = carTransform.rotation.eulerAngles.z
             };
-
             string json = JsonUtility.ToJson(data, true);
             File.WriteAllText(savePath, json);
 
-            // ЛОГИРОВАНИЕ СОХРАНЕНИЯ
             GameLogger.Log(GameLogger.LogCategory.System,
                 $"Данные машины сохранены: Pos({data.posX:F2}, {data.posY:F2}, {data.posZ:F2})");
             GameLogger.LogEvent("CarDataSaved", $"Position: {carTransform.position}");
         }
         catch (System.Exception e)
         {
-            // ЛОГИРОВАНИЕ ОШИБКИ
             GameLogger.LogError(GameLogger.LogCategory.Error,
                 $"Ошибка сохранения данных машины: {e.Message}");
         }
     }
 
-    // Загрузить данные ииз файла при загрузке игры
+    /// <summary>
+    /// Загружает позицию и поворот машины из JSON-файла.
+    /// Если файл не найден — логирует предупреждение и оставляет машину на позиции по умолчанию.
+    /// </summary>
     public void LoadCarData()
     {
         if (File.Exists(savePath))
@@ -84,7 +109,6 @@ public class CarSaveSystem : MonoBehaviour
                 carTransform.position = new Vector3(data.posX, data.posY, data.posZ);
                 carTransform.rotation = Quaternion.Euler(data.rotX, data.rotY, data.rotZ);
 
-                // ЛОГИРОВАНИЕ ЗАГРУЗКИ
                 GameLogger.Log(GameLogger.LogCategory.System,
                     $"Данные машины загружены: Pos({data.posX:F2}, {data.posY:F2}, {data.posZ:F2})");
                 GameLogger.LogEvent("CarDataLoaded", $"Position: {carTransform.position}");
@@ -102,7 +126,7 @@ public class CarSaveSystem : MonoBehaviour
         }
     }
 
-    // Удалить сохранение
+    /// <summary>Удаляет файл сохранения с диска.</summary>
     public void DeleteSave()
     {
         if (File.Exists(savePath))
@@ -112,7 +136,10 @@ public class CarSaveSystem : MonoBehaviour
         }
     }
 
-    // ДОБАВЬ ЭТОТ МЕТОД для тестов
+    /// <summary>
+    /// Задаёт произвольный путь к файлу сохранения. Используется в тестах.
+    /// </summary>
+    /// <param name="path">Абсолютный путь к целевому JSON-файлу.</param>
     public void SetSavePath(string path)
     {
         customSavePath = path;
